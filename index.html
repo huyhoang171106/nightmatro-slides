@@ -1,0 +1,1218 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nightmatro — Ga Số 0 · Slide Thuyết Trình</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Be+Vietnam+Pro:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="deck-viewport" id="viewport">
+    <main class="deck-stage" id="stage">
+
+      <!-- =================================================================
+           SLIDE 01 — COVER / HOOK (Dark Metro Tunnel)
+           ================================================================= -->
+      <section class="slide slide--dark grid-bg-dark s1 active visible" data-title="Bạn có kịp chuyến tàu cuối?" data-time="0:00–0:45" data-cue="Chiếu cảnh nhìn từ trong toa ra sân ga. Dừng 2 giây sau câu hỏi.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">LINE 1</span>
+            <span>CAM-03 · STATION 0 · BẾN THÀNH</span>
+          </div>
+          <div class="pill">ROBLOX PC · 1–4 NGƯỜI</div>
+        </div>
+
+        <div class="eyebrow reveal">Tình huống mở đầu · 0:00–0:45</div>
+        <div class="logo-tag reveal d1">NIGHTMATRO</div>
+
+        <h1 class="title display reveal d1">
+          BẠN CÓ KỊP
+          <span class="accent">CHUYẾN TÀU CUỐI?</span>
+        </h1>
+
+        <p class="subtitle body reveal d2">
+          Ba người bạn đã bước vào toa. Người thứ tư chỉ còn cách cửa vài bước. Đồng hồ còn đúng <strong>10 giây</strong> — đứng trong toa, bạn có cách nào cứu họ không?
+        </p>
+
+        <div class="stats-strip reveal d3">
+          <div class="mini-stat">
+            <div class="num">250</div>
+            <div class="lbl">Phòng chơi</div>
+          </div>
+          <div class="mini-stat">
+            <div class="num">07</div>
+            <div class="lbl">Ga nghỉ / Chặng</div>
+          </div>
+          <div class="mini-stat">
+            <div class="num">01</div>
+            <div class="lbl">Chạm là thua</div>
+          </div>
+          <div class="mini-stat">
+            <div class="num">1–4</div>
+            <div class="lbl">Co-op người chơi</div>
+          </div>
+        </div>
+
+        <div class="hero-photo shot-frame grade-moody b-shadow-yellow reveal d2">
+          <span class="shot-tag rec">● REC · TOA 01</span>
+          <img src="assets/train_to_platform_bt.jpg" alt="Bên trong toa tàu BenThanhStation nhìn về cửa ra sân ga" />
+          <div class="hud-clock">
+            <div class="t-lbl">TRAIN TIMER</div>
+            <div class="t-val">00:10</div>
+          </div>
+          <div class="shot-caption">BenThanhStation · Nhìn từ trong toa ra cửa chắn sân ga (Roblox Studio)</div>
+        </div>
+
+        <div class="hazard-stripe bottom-stripe"></div>
+
+        <div class="slide-meta">
+          <div>01–02 · GIỚI THIỆU VÀ VÒNG CHƠI</div>
+          <div>01<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Em xin chào thầy cô và các bạn. Hãy tưởng tượng cả nhóm bốn người đang chạy đến chuyến tàu cuối. Ba người đã vào toa, người thứ tư chỉ còn cách cửa vài bước. Đồng hồ còn đúng mười giây. Nếu là người đang đứng trong toa, bạn có cách nào giúp người bạn đó không?</p>
+          <p>Đó là một tình huống trong Nightmatro, game kinh dị sinh tồn mà nhóm em phát triển trên Roblox cho PC. Người chơi có thể đi một mình hoặc lập nhóm tối đa bốn người. Đích đến là vượt qua 250 phòng, lên tàu ở cả bảy ga và sống sót trên chuyến cuối.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 02 — CORE LOOP & ACTUAL LIVE MAPS (Paper Editorial)
+           ================================================================= -->
+      <section class="slide grid-bg s2" data-title="Một lượt chơi diễn ra thế nào?" data-time="0:45–1:40" data-cue="Chỉ lần lượt 5 bước Mở cửa → Đọc tín hiệu → Vượt phòng → Lên tàu → Chuẩn bị chặng mới.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">01</span>
+            <span>VÒNG CHƠI CỐT LÕI &amp; MAP THỰC TẾ</span>
+          </div>
+          <div class="pill">LIVE STUDIO · 43/57 POOL</div>
+        </div>
+
+        <h1 class="h display reveal">MỘT LƯỢT CHƠI DIỄN RA THẾ NÀO?</h1>
+
+        <div class="loop-flow reveal d1">
+          <div class="l-step ls1">
+            <div>
+              <div class="n">BƯỚC 01</div>
+              <div class="t">Mở cửa</div>
+              <div class="d">Tỉnh dậy trên ga metro lạ, rời sảnh lập nhóm 1–4 người.</div>
+            </div>
+            <div class="arr"></div>
+          </div>
+          <div class="l-step ls2">
+            <div>
+              <div class="n">BƯỚC 02</div>
+              <div class="t">Đọc tín hiệu</div>
+              <div class="d">Nhìn mũi tên vàng, khe thấp, biển EXIT đỏ hay tiếng nhiễu.</div>
+            </div>
+            <div class="arr"></div>
+          </div>
+          <div class="l-step ls3">
+            <div>
+              <div class="n">BƯỚC 03</div>
+              <div class="t">Vượt phòng</div>
+              <div class="d">Chạy, wallhop, cúi/trượt, gạt cầu dao mở khoá cửa ra.</div>
+            </div>
+            <div class="arr"></div>
+          </div>
+          <div class="l-step ls4">
+            <div>
+              <div class="n">BƯỚC 04</div>
+              <div class="t">Lên tàu</div>
+              <div class="d">Bước hẳn vào toa (TrainZone) ở cuối mỗi chặng.</div>
+            </div>
+            <div class="arr"></div>
+          </div>
+          <div class="l-step ls5">
+            <div>
+              <div class="n">BƯỚC 05</div>
+              <div class="t">Chặng mới</div>
+              <div class="d">Mua đồ bằng vé, bỏ phiếu biến thể, lên thang máy đi tiếp.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="maps-label reveal d2">
+          <span>▸ ẢNH CHỤP TRỰC TIẾP TỪ CÁC MAP NGƯỜI CHƠI THẬT SỰ ĐI QUA</span>
+          <span style="color:var(--metro-blue);">SOURCE: LIVE GameManager.templateFor</span>
+        </div>
+
+        <div class="maps-grid reveal d2">
+          <div class="shot-frame">
+            <span class="shot-tag">SẢNH · LIVE</span>
+            <img src="assets/lobby_saferoom.jpg" alt="LobbySaferoomTest sảnh lập nhóm" />
+            <div class="shot-caption">LobbySaferoomTest · Lập nhóm</div>
+          </div>
+          <div class="shot-frame">
+            <span class="shot-tag">TUTORIAL 02</span>
+            <img src="assets/wallhop_room.jpg" alt="WallHopRoom phòng leo tường" />
+            <div class="shot-caption">WallHopRoom · Bật tường</div>
+          </div>
+          <div class="shot-frame">
+            <span class="shot-tag">TUTORIAL 05</span>
+            <img src="assets/slide_room.jpg" alt="SlideRoom đường hầm bảo trì" />
+            <div class="shot-caption">SlideRoom · Service Tunnel</div>
+          </div>
+          <div class="shot-frame">
+            <span class="shot-tag">CẦU DAO</span>
+            <img src="assets/breaker_mezzanine.jpg" alt="BreakerMezzanine phòng cầu dao đỏ" />
+            <div class="shot-caption">BreakerMezzanine · Mở EXIT</div>
+          </div>
+        </div>
+
+        <div class="cues-bar reveal d3">
+          <div class="cue-item">
+            <span class="cue-chip" style="background:var(--hazard);color:var(--ink);border-color:var(--hazard);">MŨI TÊN →</span>
+            <div class="cue-text">Đọc hướng rẽ ngay trước góc cua</div>
+          </div>
+          <div class="cue-item">
+            <span class="cue-chip" style="background:var(--rust);">KHE THẤP</span>
+            <div class="cue-text">Giữ C cúi hoặc Shift+C trượt qua</div>
+          </div>
+          <div class="cue-item">
+            <span class="cue-chip" style="background:var(--heed);">EXIT ĐỎ</span>
+            <div class="cue-text">Tìm đủ cầu dao để mở khoá cửa</div>
+          </div>
+          <div class="cue-item">
+            <span class="cue-chip" style="background:var(--metro-blue);">STUDIO NOTE</span>
+            <div class="cue-text">43/57 phòng mẫu tồn tại · 7 ga dùng chung <strong>SaferoomRemake</strong></div>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>01–02 · GIỚI THIỆU VÀ VÒNG CHƠI</div>
+          <div>02<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Câu chuyện bắt đầu khi một hành khách ngủ quên trên tàu. Lúc tỉnh dậy, bạn bước xuống một ga metro lạ. Vạch vàng, hàng ghế và biển EXIT vẫn rất quen thuộc, nhưng càng đi sâu, hành lang càng méo lệch và ánh sáng cứ yếu dần.</p>
+          <p>Ở mỗi cánh cửa, người chơi phải nhìn thật nhanh để quyết định bước tiếp theo. Thấy mũi tên dưới sàn thì chuẩn bị rẽ. Thấy khe thấp thì lấy đà trượt qua. Nếu biển EXIT vẫn đỏ, cả đội phải tìm đủ cầu dao để mở khóa.</p>
+          <p>Qua nhiều phòng như vậy, nhóm sẽ đến ga, lên tàu rồi có thời gian mua đồ và chọn thử thách cho chặng sau. (Lưu ý kiểm tra live Studio: Sảnh đang cấu hình là LobbySaferoomTest, khác với BenThanhReplica ở file local repo.)</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 03 — CRAVE vs HEED & LAPSE (Dark Interactive Quiz)
+           ================================================================= -->
+      <section class="slide slide--dark grid-bg-dark s3" data-title="Cùng là đôi mắt, phản ứng nào đúng?" data-time="1:40–2:40" data-cue="Đợi 3 giây cho khán giả đoán rồi bấm [A] hiện đáp án. Kết bằng ảnh chỗ nấp Lapse.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">02</span>
+            <span>SINH TỒN &amp; PHẢN XẠ NGƯỢC</span>
+          </div>
+          <div class="pill">TỪ CHẶNG 2 · PHÍM [A] HIỆN ĐÁP ÁN</div>
+        </div>
+
+        <h1 class="h display reveal">CÙNG LÀ ĐÔI MẮT,<br/><span style="color:var(--hazard);">PHẢN ỨNG NÀO ĐÚNG?</span></h1>
+
+        <button class="quiz-btn reveal d1" id="btn-reveal-eyes" type="button">HIỆN ĐÁP ÁN [A]</button>
+
+        <div class="eyes-row reveal d1">
+          <!-- CRAVE -->
+          <div class="entity-card crave-card">
+            <div class="ent-head">
+              <span class="ent-name" style="color:#E6ECF5;">CRAVE</span>
+              <span class="ent-badge" style="color:#E6ECF5;">MẮT TRẮNG · NGANG</span>
+            </div>
+            <div class="eye-stage">
+              <img class="eye-art" src="assets/boss_crave_eye.png" alt="Crave — ảnh mắt trắng nằm ngang giải mã từ EyeImages.luau" />
+            </div>
+            <div class="answer-box">
+              <div class="prompt-txt">? NÊN NHÌN HAY QUAY ĐI ?</div>
+              <div class="revealed-txt">
+                <div class="ans-title" style="color:#E6ECF5;">✗ QUAY ĐI — ĐỪNG NHÌN!</div>
+                <div class="ans-desc">Càng giữ trong tâm màn hình, nó càng tiến nhanh. Chạm lần 1: ảo giác 150s; lần 2: chết.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HEED -->
+          <div class="entity-card heed-card">
+            <div class="ent-head">
+              <span class="ent-name" style="color:#FF6060;">HEED</span>
+              <span class="ent-badge" style="color:#FF6060;">MẮT ĐỎ · DỌC</span>
+            </div>
+            <div class="eye-stage">
+              <img class="eye-art" src="assets/boss_heed_eye.png" alt="Heed — ảnh mắt đỏ dựng đứng giải mã từ EyeImages.luau" />
+            </div>
+            <div class="answer-box">
+              <div class="prompt-txt">? NÊN NHÌN HAY QUAY ĐI ?</div>
+              <div class="revealed-txt">
+                <div class="ans-title" style="color:var(--exit-bright);">✓ ĐÁP ÁN: NHÌN ≥ 0,3 GIÂY!</div>
+                <div class="ans-desc">Mỗi người phải TỰ nhìn thẳng vào nó ít nhất 0,3s rồi mới chạy tiếp. Quay lưng là nó đuổi!</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- LAPSE (LIVE 3D VISAGE MODEL!) -->
+          <div class="entity-card lapse-card">
+            <div class="ent-head">
+              <span class="ent-name" style="color:#fff;">LAPSE</span>
+              <span class="ent-badge" style="color:var(--hazard);">VISAGE 3D · TRỐN</span>
+            </div>
+            <div class="eye-stage">
+              <img class="lapse-img" src="assets/boss_lapse_visage.jpg" alt="LapseVisage 3D mới nhất chụp trực tiếp từ Roblox Studio MCP" />
+            </div>
+            <div class="answer-box" style="border-color:#DEDCD6;background:#0A0C0D;">
+              <div class="ans-title" style="color:var(--hazard);font-size:25px;">TRƯỢT VÀO HỐC THÔNG GIÓ</div>
+              <div class="ans-desc">Bắt đầu từ phòng 8, lặp mỗi 14 phòng. Nghe tiếng glitch → lao tốc độ 180 studs/s.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-strip reveal d2">
+          <div class="shot-frame vent-mini">
+            <span class="shot-tag">FIXEDVENTS · TRỐN</span>
+            <img src="assets/vent_left.jpg" alt="VentLeft lỗ thông gió trốn Lapse" />
+            <div class="shot-caption">VentLeft · Hốc tường trái</div>
+          </div>
+          <div class="extra-ent with-thumb">
+            <img class="ent-thumb" src="assets/boss_dozer.png" alt="Dozer — khung hình F2 mở mắt cười từ DozerImages.luau" />
+            <div>
+              <div class="k">▸ DOZER (CHẶNG 2 · 28% / PHÒNG)</div>
+              <p>Mặt vàng nhắm mắt cảnh báo <strong>2 giây</strong>. Khi mắt mở (1 giây), phải <strong>đứng hẳn và giữ C</strong> — còn đang trượt vẫn chết!</p>
+            </div>
+          </div>
+          <div class="extra-ent">
+            <div class="k">▸ CORRUPTION (CHỐNG AFK)</div>
+            <p>Đứng yên <strong>30 giây</strong> ngoài vùng an toàn sẽ kích hoạt đếm ngược <strong>5 giây</strong>. Phải di chuyển hơn 3 studs để thoát.</p>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>03–04 · SINH TỒN VÀ PHỐI HỢP</div>
+          <div>03<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Mời các bạn nhìn hai đôi mắt trích trực tiếp từ game trên màn hình. Một con buộc mình phải nhìn vào nó, con còn lại càng nhìn càng nguy hiểm. Các bạn đoán mình nên nhìn vào mắt trắng nằm ngang (Crave) hay mắt đỏ dựng đứng (Heed)?</p>
+          <p><strong>[Bấm A]</strong> Đáp án là mắt đỏ. Với Heed, mỗi người phải tự nhìn vào nó ít nhất 0,3 giây rồi mới chạy tiếp. Còn với Crave màu trắng, mình phải quay đi. Càng giữ nó ở giữa màn hình, nó càng tiến nhanh về phía mình.</p>
+          <p>Đến lượt Lapse, tín hiệu lại là âm thanh bị lỗi và phần rìa màn hình bắt đầu nhiễu. Lúc này, cả đội phải tìm lỗ thông gió, trượt vào nấp và đợi nó lao qua.</p>
+          <p><em>(Ghi chú SE370):</em> Dozer cho 2 giây cảnh báo để dừng và giữ C; Corruption phạt đứng yên sau 30 giây ngoài vùng an toàn.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 04 — 10 SECONDS ON PLATFORM / DELAY FUSE (Hazard Yellow!)
+           ================================================================= -->
+      <section class="slide slide--yellow grid-bg s4" data-title="Mười giây cuối ở sân ga" data-time="2:40–3:40" data-cue="Khi nói đến tác dụng của Delay Fuse, bấm [D] đổi đồng hồ 00:10 → 00:30.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">03</span>
+            <span>ÁP LỰC THỜI GIAN &amp; PHỐI HỢP</span>
+          </div>
+          <div class="pill">TỪ CHẶNG 2 · PHÍM [D] DEMO +20S</div>
+        </div>
+
+        <h1 class="h display reveal">10 GIÂY CUỐI Ở SÂN GA</h1>
+
+        <div class="timer-card reveal d1">
+          <div class="fuse-stamp">+20 GIÂY!</div>
+          <div class="timer-top">
+            <span>TRAIN TIMER · CHẶNG 2+ (GỐC 150S)</span>
+            <span>SPEED: 90 STUDS/S</span>
+          </div>
+          <div class="timer-num" id="timer-val">00:10</div>
+          <div class="timer-status">
+            <span id="timer-status-text">NGUY HIỂM · HẾT GIỜ LÀ QUÁI ĐUỔI XUYÊN TƯỜNG</span>
+            <button class="fuse-btn" id="btn-delay-fuse" type="button">DÙNG DELAY FUSE +20S [D]</button>
+          </div>
+        </div>
+
+        <div class="compare-row reveal d2">
+          <div class="item-card active-item">
+            <span class="tag">CỨU ĐỒNG ĐỘI · 8 VÉ</span>
+            <h3>DELAY FUSE</h3>
+            <p>Cộng ngay <strong>+20 giây</strong> vào đồng hồ chung của cả đội (tối đa +60s mỗi chặng).</p>
+          </div>
+          <div class="item-card">
+            <span class="tag alt">BẢN THÂN · 8 VÉ / 9 VÉ</span>
+            <h3>GIÀY / OLD WATCH</h3>
+            <p><strong>Running Shoes</strong> (8 vé): +3 tốc độ chạy. <strong>Old Watch</strong> (9 vé): -10s thành tích speedrun.</p>
+          </div>
+        </div>
+
+        <div class="boarding-shot shot-frame reveal d1">
+          <span class="shot-tag rec">● SAFEROOMREMAKE</span>
+          <img src="assets/saferoom_boarding.jpg" alt="Lối đổ nát dẫn thẳng vào cửa tàu đang mở sáng" />
+          <div class="shot-caption">Chỉ an toàn khi bước HẲN vào trong toa (TrainZone) · Đứng trên sân ga vẫn bị bắt!</div>
+        </div>
+
+        <div class="danger-note reveal d2">
+          <img class="tm-thumb" src="assets/boss_timer_monster.jpg" alt="TimerMonster — model 3D đầu tàu hỏa chụp từ Roblox Studio MCP" />
+          <div class="warn-box">TIMER<br/>MONSTER<br/>(00:00)</div>
+          <p>
+            Khi đồng hồ về 0, quái có <strong>đèn pha trên đầu</strong> lao thẳng xuyên tường tới từng người chưa vào toa. Quyết định mua đồ ở ga trước định đoạt số phận cả đội ở ga sau — nếu cả nhóm bị hạ, <strong>chơi lại từ đầu</strong>.
+          </p>
+        </div>
+
+        <div class="slide-meta">
+          <div>03–04 · SINH TỒN VÀ PHỐI HỢP</div>
+          <div>04<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Quay lại câu hỏi đầu bài. Từ chặng hai, mỗi chặng bắt đầu với 150 giây. Bạn cuối cùng đã tới sân ga, nhưng chỉ khi bước hẳn vào toa thì bạn ấy mới an toàn. Hết giờ, một con quái có đèn pha trên đầu sẽ đuổi theo người còn ở ngoài, kể cả xuyên qua tường.</p>
+          <p><strong>[Bấm D]</strong> Vậy ba người trong toa có thể làm gì? Nếu một người đã mua Delay Fuse ở ga trước và dùng ngay lúc này, cả đội được cộng thêm 20 giây. Từ mười giây, người bạn ấy có tới ba mươi giây để về tàu.</p>
+          <p>Món đồ đó có giá tám vé. Cũng với tám vé, mình có thể mua giày để bản thân chạy nhanh hơn (hoặc Old Watch 9 vé trừ 10 giây thành tích). Như vậy, quyết định từ ga trước có thể thay đổi kết quả của cả nhóm ở ga sau.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 05 — 250-ROOM PROGRESSION & MODIFIERS / XP (Paper Chart)
+           ================================================================= -->
+      <section class="slide grid-bg s5" data-title="Đi xa hơn, lên cấp và phá kỷ lục" data-time="3:40–4:50" data-cue="Chỉ tuyến ga 20→50→90→130→170→210→250. Bấm [X] minh họa XP ga 3 tăng 70 → 105 XP.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">04</span>
+            <span>TIẾN TRÌNH 250 PHÒNG &amp; HỆ THỐNG BIẾN THỂ</span>
+          </div>
+          <div class="pill">7 CHẶNG · PHÍM [X] BẬT BIẾN THỂ</div>
+        </div>
+
+        <h1 class="h display reveal">ĐI XA HƠN, LÊN CẤP<br/>VÀ PHÁ KỶ LỤC</h1>
+
+        <div class="xp-card reveal d1">
+          <div class="xp-head">
+            <span>VÍ DỤ PHẦN THƯỞNG · GA NGHỈ 3</span>
+            <button class="xp-toggle" id="btn-toggle-mod" type="button">BẬT BIẾN THỂ [X]</button>
+          </div>
+          <div class="xp-nums">
+            <div class="xp-big" id="xp-big">70 XP</div>
+            <div class="xp-sub" id="xp-sub">Ga nghỉ 3 · Mức thưởng gốc<br/>(WeakLight ×1.2 + Blackout ×1.3)</div>
+          </div>
+          <div class="xp-chips">
+            <span class="mod-chip">WeakLight: Đèn pin ×0.5 (×1.2)</span>
+            <span class="mod-chip">Blackout: Tối phòng (×1.3)</span>
+            <span class="mod-chip">Trần: ×1.5</span>
+          </div>
+        </div>
+
+        <div class="route-chart-wrap reveal d1">
+          <div class="chart-title">
+            <span>SƠ ĐỒ TUYẾN GA — TỔNG 250 PHÒNG (SEGMENT_ROOMS)</span>
+            <span style="color:var(--metro-blue);">20 · 30 · 40 · 40 · 40 · 40 · 40</span>
+          </div>
+          <div class="bars">
+            <div class="bar" style="height:40%; background:var(--teal); color:#fff;">
+              <span class="top-lbl">GA 1</span>
+              <span class="cnt">20p</span>
+              <span class="x-lbl">→ 20</span>
+            </div>
+            <div class="bar" style="height:60%; background:var(--metro-blue); color:#fff;">
+              <span class="top-lbl">GA 2</span>
+              <span class="cnt">30p</span>
+              <span class="x-lbl">→ 50</span>
+            </div>
+            <div class="bar" style="height:80%; background:var(--hazard); color:var(--ink);">
+              <span class="top-lbl">GA 3</span>
+              <span class="cnt">40p</span>
+              <span class="x-lbl">→ 90</span>
+            </div>
+            <div class="bar" style="height:80%; background:var(--rust); color:#fff;">
+              <span class="top-lbl">GA 4</span>
+              <span class="cnt">40p</span>
+              <span class="x-lbl">→ 130</span>
+            </div>
+            <div class="bar" style="height:80%; background:var(--heed); color:#fff;">
+              <span class="top-lbl">GA 5</span>
+              <span class="cnt">40p</span>
+              <span class="x-lbl">→ 170</span>
+            </div>
+            <div class="bar" style="height:80%; background:var(--panel); color:var(--hazard);">
+              <span class="top-lbl">GA 6</span>
+              <span class="cnt">40p</span>
+              <span class="x-lbl">→ 210</span>
+            </div>
+            <div class="bar" style="height:80%; background:var(--exit); color:#fff;">
+              <span class="top-lbl">GA 7</span>
+              <span class="cnt">40p</span>
+              <span class="x-lbl">→ 250 ★</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="side-shots reveal d2">
+          <div class="shot-frame grade-moody">
+            <span class="shot-tag">MINROOM 16</span>
+            <img src="assets/distorted_room.jpg" alt="Distorted phòng cột nghiêng méo lệch" />
+            <div class="shot-caption">Distorted · Hành lang méo dần</div>
+          </div>
+          <div class="shot-frame grade-moody">
+            <span class="shot-tag">MINROOM 06</span>
+            <img src="assets/hallway.jpg" alt="Hallway hành lang dài metro" />
+            <div class="shot-caption">Hallway · Ánh đèn suy giảm</div>
+          </div>
+        </div>
+
+        <div class="meta-strip reveal d3">
+          <div class="m-pill"><strong>100 XP</strong> = +1 Cấp độ</div>
+          <div class="m-pill"><strong>60 → 100</strong> XP gốc/ga</div>
+          <div class="m-pill"><strong>5 Biến thể</strong> (×0.5 → ×1.5)</div>
+          <div class="m-pill"><strong>3 Đua top:</strong> Xa nhất · Né quái · Nhanh nhất</div>
+        </div>
+
+        <div class="slide-meta">
+          <div>05–06 · TIẾN TRÌNH VÀ QUẢNG BÁ</div>
+          <div>05<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Vậy sau một lần thất bại, điều gì khiến người chơi muốn thử lại? Nhóm em chia tiến trình thành hai phần.</p>
+          <p>Trong một lượt, hai mươi phòng đầu cho người chơi làm quen với đường chạy và lần truy đuổi đầu tiên. Chặng hai tăng lên ba mươi phòng, có thêm áp lực thời gian và các loại quái mới. Từ chặng ba, mỗi chặng dài bốn mươi phòng.</p>
+          <p><strong>[Bấm X]</strong> Ở ga nghỉ, cả đội được bỏ phiếu chọn biến thể. WeakLight làm đèn pin chỉ chiếu xa một nửa (×1.2), Blackout làm tối phòng (×1.3). Khi cả hai cùng bật ở ga 3, hệ số chạm trần ×1.5, thưởng tăng từ 70 lên 105 XP (+35 XP).</p>
+          <p>Về lâu dài, cứ 100 XP lên 1 cấp, cộng thêm bảng đua xa nhất, né quái nhiều nhất và hoàn thành nhanh nhất.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 06 — VIRAL MARKETING / 3-FRAME VERTICAL STORYBOARD (Dark)
+           ================================================================= -->
+      <section class="slide slide--dark grid-bg-dark s6" data-title="Biến một câu đố thành lời mời chơi" data-time="4:50–5:50" data-cue="Minh họa video dọc 15s bằng 3 khung hình: Hai đôi mắt → Chọn sai → Thử lại cùng bạn bè.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">05</span>
+            <span>CHIẾN LƯỢC QUẢNG BÁ &amp; ĐO LƯỜNG</span>
+          </div>
+          <div class="pill">TIKTOK · YOUTUBE SHORTS · 15S</div>
+        </div>
+
+        <h1 class="h display reveal">BIẾN MỘT CÂU ĐỐ THÀNH <span style="color:var(--hazard);">LỜI MỜI CHƠI</span></h1>
+        <div class="sub-kicker reveal d1">KỊCH BẢN VIDEO DỌC 9:16 — THỬ NGHIỆM TRƯỚC KHI MỞ CÔNG KHAI</div>
+
+        <div class="phones-row reveal d2">
+          <!-- FRAME 1 -->
+          <div class="phone p1">
+            <div class="phone-top"><span>00:00–00:03</span><span>HOOK</span></div>
+            <div class="phone-screen" style="background:#07090C;">
+              <div style="display:flex;gap:14px;align-items:center;margin-bottom:24px;">
+                <img src="assets/boss_crave_eye.png" alt="Crave" style="width:150px;height:78px;object-fit:contain;image-rendering:pixelated;" />
+                <img src="assets/boss_heed_eye.png" alt="Heed" style="width:78px;height:132px;object-fit:contain;image-rendering:pixelated;" />
+              </div>
+              <div class="display" style="font-size:38px;color:var(--hazard);line-height:1.26;">MẮT TRẮNG<br/>HAY MẮT ĐỎ?</div>
+              <div class="mono" style="font-size:15px;color:#CFC8B8;margin-top:16px;">COMMENT ĐÁP ÁN TRONG 3S!</div>
+            </div>
+            <div class="phone-caption">
+              <strong>KHUNG 01 · GIỮ CHÂN</strong>
+              Mở bằng đúng câu đố khán giả vừa gặp trên slide 03.
+            </div>
+          </div>
+
+          <!-- FRAME 2 -->
+          <div class="phone p2">
+            <div class="phone-top"><span>00:03–00:11</span><span>FAIL + LA HÉT</span></div>
+            <div class="phone-screen bg-photo">
+              <img src="assets/hallway.jpg" alt="Hành lang metro tối" />
+              <div class="phone-overlay">
+                <img src="assets/boss_lapse_visage.jpg" alt="LapseVisage Jumpscare" style="width:260px;border:3px solid var(--heed);margin-bottom:14px;" />
+                <div style="background:var(--heed);color:#fff;border:3px solid #fff;padding:8px 16px;font-family:var(--font-display);font-size:28px;font-weight:900;">“Ê NHÌN NÓ!”</div>
+                <div class="mono" style="font-size:15px;color:var(--hazard);margin-top:10px;background:#000;padding:4px 8px;">→ BẠN CHỌN SAI MẮT RỒI</div>
+              </div>
+            </div>
+            <div class="phone-caption">
+              <strong>KHUNG 02 · CAO TRÀO</strong>
+              1 người chọn sai, đồng đội hét lên nhắc, jumpscare nổ.
+            </div>
+          </div>
+
+          <!-- FRAME 3 -->
+          <div class="phone p3">
+            <div class="phone-top"><span>00:11–00:15</span><span>CTA TEAM 4</span></div>
+            <div class="phone-screen bg-photo">
+              <img src="assets/saferoom_boarding.jpg" alt="Cửa tàu đang mở sáng" />
+              <div class="phone-overlay">
+                <div style="background:var(--hazard);color:var(--ink);border:4px solid var(--ink);padding:10px 18px;font-family:var(--font-display);font-size:34px;font-weight:900;">NIGHTMATRO</div>
+                <div style="background:var(--exit);color:#fff;border:3px solid #fff;padding:8px 14px;margin-top:14px;font-family:var(--font-mono);font-size:18px;font-weight:700;">RỦ THÊM 3 ĐỨA<br/>CHƠI TRÊN PC!</div>
+              </div>
+            </div>
+            <div class="phone-caption">
+              <strong>KHUNG 03 · CHUYỂN ĐỔI</strong>
+              Lời mời rõ ràng: vào game thử lại cùng hội 4 người.
+            </div>
+          </div>
+        </div>
+
+        <div class="strategy-col reveal d2">
+          <div class="strat-box">
+            <div class="st-k">▸ 02 NHÓM NGƯỜI CHƠI MỤC TIÊU</div>
+            <h3>TẠO TÒ MÒ → CHƠI CÙNG NHAU</h3>
+            <ul>
+              <li><strong>Nhóm kinh dị co-op:</strong> thích khoảnh khắc hét, cứu đồng đội giây cuối.</li>
+              <li><strong>Nhóm đua thành tích:</strong> thích speedrun, né quái, so phòng xa nhất.</li>
+            </ul>
+          </div>
+          <div class="strat-box">
+            <div class="st-k">▸ HỢP TÁC CREATOR ROBLOX VN</div>
+            <h3>THỬ THÁCH ĐUA TỚI GA 1</h3>
+            <p>Mời creator Việt thi xem đội 4 người nào chạm Ga 1 nhanh nhất và giữ lại đoạn hét cười thật.</p>
+          </div>
+          <div class="strat-box" style="border-color:var(--hazard);">
+            <div class="st-k">▸ PHỄU ĐO LƯỜNG (A/B TEST)</div>
+            <h3>KHÔNG ĐOÁN BẰNG CẢM TÍNH</h3>
+            <p>So 2 kiểu clip qua <strong>tỷ lệ nhấp vào game</strong> → theo dõi <strong>% người mới tới được Ga 1</strong>. Rớt sớm thì sửa ngay Tutorial.</p>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>05–06 · TIẾN TRÌNH VÀ QUẢNG BÁ</div>
+          <div>06<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Nhóm em dự kiến tiếp cận hai nhóm chính là những bạn thích chơi kinh dị cùng bạn bè và những bạn thích đua thành tích.</p>
+          <p>Trước khi mở thử nghiệm, nhóm sẽ dựng một clip khoảng 15 giây cho TikTok và YouTube Shorts. Ba giây đầu là câu hỏi “Mắt xanh hay mắt đỏ?”. Sau đó là cảnh một người chọn sai, đồng đội hét lên nhắc và cả nhóm thử lại. Cuối clip là tên Nightmatro và lời mời rủ thêm ba người chơi cùng trên PC.</p>
+          <p>Khi mở thử nghiệm, nhóm dự định mời các bạn làm nội dung Roblox Việt Nam thi xem đội nào tới ga một nhanh nhất, đồng thời theo dõi tỷ lệ nhấp và tỷ lệ người mới thực sự đến được ga một.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 07 — MONETIZATION (Tickets vs Robux Cosmetics)
+           ================================================================= -->
+      <section class="slide grid-bg s7" data-title="Người chơi sẽ muốn trả tiền cho điều gì?" data-time="5:50–6:50" data-cue="Chia đôi màn hình: trái là cửa hàng vé sinh tồn, phải là trang trí Robux đề xuất.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">06</span>
+            <span>MÔ HÌNH DOANH THU CÔNG BẰNG</span>
+          </div>
+          <div class="pill">ĐỀ XUẤT · TÁCH BIỆT VÉ &amp; ROBUX</div>
+        </div>
+
+        <h1 class="h display reveal">NGƯỜI CHƠI SẼ MUỐN TRẢ TIỀN<br/>CHO ĐIỀU GÌ?</h1>
+        <div class="fair-badge reveal d1">KHÔNG BÁN SỨC MẠNH</div>
+
+        <div class="split-table reveal d1">
+          <!-- LEFT: TICKETS -->
+          <div class="col-card col-left">
+            <div class="col-head">
+              <h2>CỬA HÀNG VÉ</h2>
+              <span class="tag">TRONG LƯỢT · 0 R$</span>
+            </div>
+            <div class="col-body">
+              <div class="m-row">
+                <div><strong>Delay Fuse</strong><span class="sub">+20s Train Timer chung (tối đa +60s/chặng)</span></div>
+                <span class="price">8 VÉ</span>
+              </div>
+              <div class="m-row">
+                <div><strong>Running Shoes / Old Watch</strong><span class="sub">+3 tốc độ chạy · hoặc -10s thời gian chạy</span></div>
+                <span class="price">8–9 VÉ</span>
+              </div>
+              <div class="m-row">
+                <div><strong>Amulet (Bùa hộ mệnh)</strong><span class="sub">Chịu 1 chạm Lapse tự động, bất tử 2 giây</span></div>
+                <span class="price">12 VÉ</span>
+              </div>
+              <div class="m-row">
+                <div><strong>Flash / Energy / Bulb / Chalk / Pager</strong><span class="sub">Mỗi ga bán ngẫu nhiên 4/10 món (live Studio)</span></div>
+                <span class="price">4–9 VÉ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: ROBUX COSMETICS -->
+          <div class="col-card col-right">
+            <div class="col-head">
+              <h2>TRANG TRÍ ROBUX</h2>
+              <span class="tag">ĐỀ XUẤT · ĐỊNH DANH</span>
+            </div>
+            <div class="col-body">
+              <div class="m-row">
+                <div><strong>Vỏ đèn pin Ga Bến Thành</strong><span class="sub">Đổi ngoại hình &amp; màu tia — tầm chiếu giữ nguyên</span></div>
+                <span class="price">COSMETIC</span>
+              </div>
+              <div class="m-row">
+                <div><strong>Bộ sưu tập theo tuyến tàu</strong><span class="sub">Đèn pin, khung hồ sơ, danh hiệu theo từng ga mới</span></div>
+                <span class="price">BUNDLE</span>
+              </div>
+              <div class="m-row">
+                <div><strong>FX di chuyển &amp; khoang tàu</strong><span class="sub">Vệt slide, âm bước chân, livery tàu nhóm 15s</span></div>
+                <span class="price">STYLE</span>
+              </div>
+              <div class="m-row">
+                <div><strong>Game Pass tiện ích (lộ trình)</strong><span class="sub">VIP · Vé x2 · Hồn Ma Sân Ga (bay theo báo Lapse)</span></div>
+                <span class="price">199–349 R$</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="principle-bar reveal d2">
+          <div class="no-p2w">NO PAY-TO-WIN</div>
+          <p>
+            Vé kiếm qua từng cánh cửa phục vụ chiến thuật sinh tồn, <strong>chưa tính là doanh thu</strong>. Đồ cứu mạng (Amulet, Delay Fuse, Old Watch) giữ nguyên trong shop vé để bảng xếp hạng công bằng. <em>Nếu có gói hồi sinh trả phí sau này, lượt đó sẽ gắn nhãn "assisted".</em>
+          </p>
+        </div>
+
+        <div class="slide-meta">
+          <div>07–08 · DOANH THU VÀ PHÁT HÀNH</div>
+          <div>07<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Hiện tại, qua cửa sang phòng thường, người chơi nhận được vé. Đến ga nghỉ, mỗi người được chọn mua trong bốn món ngẫu nhiên (live Studio đang bật SHOP_ENABLED = true với 10 món). Vé kiếm trong lượt chơi, nên phần cửa hàng này phục vụ chiến thuật sinh tồn và nhóm chưa tính là doanh thu.</p>
+          <p>Hướng kiếm tiền đầu tiên nhóm đề xuất là bán đồ trang trí bằng Robux: vỏ đèn pin lấy cảm hứng từ biển chỉ dẫn ga Bến Thành, khung hồ sơ, danh hiệu theo tuyến tàu. Vỏ đèn đổi nhưng tầm chiếu giữ nguyên.</p>
+          <p>Giữ các món cứu mạng trong cửa hàng vé để khi so thành tích, người chơi vẫn thấy cuộc đua công bằng. Chi tiết giá tham khảo từ <code>docs/MONETIZATION.md</code> (giai đoạn ý tưởng).</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 08 — ROADMAP PROTOTYPE -> PUBLIC LAUNCH (Metro Blue)
+           ================================================================= -->
+      <section class="slide slide--blue grid-bg-dark s8" data-title="Từ bản thử nghiệm đến bản công khai" data-time="6:50–7:50" data-cue="Hiện ba mốc Prototype PC → Thử nghiệm nhóm nhỏ → Mở rộng nội dung.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">07</span>
+            <span>LỘ TRÌNH PHÁT HÀNH &amp; CHECKLIST LIVE STUDIO</span>
+          </div>
+          <div class="pill">BLUEPRINT · ROBLOX PUBLISH</div>
+        </div>
+
+        <h1 class="h display reveal">TỪ BẢN THỬ NGHIỆM<br/>ĐẾN BẢN CÔNG KHAI</h1>
+
+        <div class="roadmap-grid reveal d1">
+          <div class="rm-card r1">
+            <div class="num">01</div>
+            <h3>Prototype PC</h3>
+            <ul>
+              <li>Tutorial, sảnh lập nhóm 1–4 người, sinh phòng 250.</li>
+              <li>Thực thể (Lapse, Crave, Heed, Dozer, Corruption, TimerMonster).</li>
+              <li>Shop, Biến thể, Bảng xếp hạng trong Studio.</li>
+            </ul>
+            <div class="status">HIỆN TẠI · TRONG STUDIO</div>
+            <div class="arr"></div>
+          </div>
+
+          <div class="rm-card r2">
+            <div class="num">02</div>
+            <h3>Thử nghiệm nhóm nhỏ</h3>
+            <ul>
+              <li>Tắt công cụ dev (<code>DEV_TOOLS_PUBLISHED = false</code>).</li>
+              <li>Test Teleport nhóm 1–4 sang cùng reserved server.</li>
+              <li>Kiểm tra DataStore lưu Level sau khi thoát/vào lại.</li>
+            </ul>
+            <div class="status">ƯU TIÊN TRƯỚC KHI MỞ</div>
+            <div class="arr"></div>
+          </div>
+
+          <div class="rm-card r3">
+            <div class="num">03</div>
+            <h3>Mở rộng nội dung</h3>
+            <ul>
+              <li>Sửa phòng có tỷ lệ bỏ cuộc cao &amp; đoạn tụt FPS trước.</li>
+              <li>Bổ sung phòng mẫu mới, biến thể &amp; thử thách tuần.</li>
+              <li>Chuẩn bị mở hỗ trợ Mobile &amp; gói trang trí tuyến tàu.</li>
+            </ul>
+            <div class="status">SAU KHI ỔN ĐỊNH</div>
+          </div>
+        </div>
+
+        <div class="audit-strip reveal d2">
+          <div class="shot-frame">
+            <span class="shot-tag">LIVE PLACE 98762924441814</span>
+            <img src="assets/lobby_saferoom.jpg" alt="Sảnh LobbySaferoomTest" />
+            <div class="shot-caption">Studio Mode: Edit · PC Only</div>
+          </div>
+          <div class="audit-items">
+            <div class="audit-item"><span class="flag-warn">⚠ DEV_TOOLS_PUBLISHED = true</span><br/>Cần đổi sang <strong>false</strong> trước khi publish công khai.</div>
+            <div class="audit-item"><span class="flag-ok">✓ SAFEROOM_REMAKE = true</span><br/>Cả 7 ga nghỉ đã thống nhất dùng SaferoomRemake.</div>
+            <div class="audit-item"><span class="flag-warn">⚠ LIVE vs REPO LỆCH NHẸ</span><br/>Studio chạy <strong>LobbySaferoomTest</strong> &amp; <strong>SHOP_ENABLED=true</strong> (repo local: BenThanhReplica / false).</div>
+            <div class="audit-item"><span class="flag-ok">✓ RESERVED SERVER CHECK</span><br/>Studio mô phỏng tại chỗ — cần test thực tế 1–4 người khi chuyển server riêng.</div>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>07–08 · DOANH THU VÀ PHÁT HÀNH</div>
+          <div>08<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Ở thời điểm làm tài liệu, nhóm đã có bản thử nghiệm trên PC trong Roblox Studio gồm phần hướng dẫn, sảnh lập nhóm, hệ thống sinh phòng, thực thể, cửa hàng và bảng xếp hạng.</p>
+          <p>Điểm quan trọng cần kiểm tra: trong Studio, việc khởi hành được mô phỏng tại chỗ; khi phát hành công khai, cả nhóm cần được teleport đến cùng một máy chủ riêng (reserved server). Ngoài ra đối chiếu trực tiếp Studio thấy <code>DEV_TOOLS_PUBLISHED = true</code> cần tắt trước khi mở công khai.</p>
+          <p>Đợt thử nghiệm nhỏ sẽ ưu tiên ghi nhận phòng nào khiến nhiều người bỏ cuộc và đoạn nào tụt FPS để sửa trong bản cập nhật đầu tiên.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 09 — DEBUG AUTOPSY: STAIRS Z-FIGHTING (Paper + Schematic)
+           ================================================================= -->
+      <section class="slide grid-bg s9" data-title="Vệt đen trên tường đến từ đâu?" data-time="7:50–8:55" data-cue="Chỉ vào mép nối tường cầu thang và hình mặt cắt thừa 0.5 stud.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">08</span>
+            <span>BÀI HỌC KỸ THUẬT #1 · GỠ LỖI THỰC TẾ</span>
+          </div>
+          <div class="pill">Z-FIGHTING · +0.5 STUD</div>
+        </div>
+
+        <h1 class="h display reveal">VỆT ĐEN TRÊN TƯỜNG<br/>ĐẾN TỪ ĐÂU?</h1>
+        <div class="bug-tag reveal d1">BUG: WALL SEAM OVERLAP</div>
+
+        <div class="left-col reveal d1">
+          <div class="stair-shot shot-frame">
+            <span class="shot-tag">LSTAIRROOM · LIVE STUDIO</span>
+            <img src="assets/l_stair_seam.jpg" alt="Góc chéo cầu thang LStairRoom thấy rõ mép nối tường phải" />
+            <div class="shot-caption">Mép nối tường – cầu thang LStairRoom · Kiểm chứng lại trên lượt 250 phòng</div>
+          </div>
+
+          <div class="debug-steps">
+            <div class="d-step">
+              <div class="n">01 · GIẢ THUYẾT SAI</div>
+              <p>Tưởng thuật toán sinh phòng đặt 2 phòng đè nhau. Soi hàng trăm phòng vẫn không thấy va chạm.</p>
+            </div>
+            <div class="d-step">
+              <div class="n">02 · THU NHỎ</div>
+              <p>Tách riêng <strong>2 phòng</strong> bị lỗi, thử chỉnh từng mảnh ở mép cửa → lộ đầu tường thừa <strong>0,5 stud</strong>.</p>
+            </div>
+            <div class="d-step">
+              <div class="n">03 · KIỂM CHỨNG</div>
+              <p>Cắt ngắn → vệt tắt. Kéo dài lại → lỗi tái hiện đúng chỗ. Xong test trọn <strong>250 phòng</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-col reveal d2">
+          <div class="diag-head">▸ MẶT CẮT MÔ PHỎNG — VÌ SAO HAI BỀ MẶT SINH VỆT ĐEN</div>
+
+          <svg viewBox="0 0 860 460" width="100%" height="440" role="img" aria-label="Sơ đồ z-fighting mép tường thừa 0.5 stud">
+            <!-- Top: Broken state -->
+            <rect x="16" y="16" width="828" height="196" fill="#101417" stroke="#EAE2CF" stroke-width="3"/>
+            <text x="40" y="54" fill="#FF6060" font-family="JetBrains Mono" font-size="22" font-weight="700">TRƯỚC KHI SỬA — Z-FIGHTING (ĐẦU TƯỜNG THỪA +0.5 STUD)</text>
+
+            <!-- Room A wall -->
+            <rect x="80" y="96" width="320" height="72" fill="#2864B4" stroke="#fff" stroke-width="3"/>
+            <text x="165" y="140" fill="#fff" font-family="JetBrains Mono" font-size="20" font-weight="700">PHÒNG TRƯỚC</text>
+
+            <!-- Stair room wall overlapping -->
+            <rect x="350" y="96" width="420" height="72" fill="#D85A20" fill-opacity="0.88" stroke="#fff" stroke-width="3"/>
+            <text x="495" y="140" fill="#fff" font-family="JetBrains Mono" font-size="20" font-weight="700">PHÒNG CẦU THANG</text>
+
+            <!-- Overlapping black z-fighting band -->
+            <rect x="350" y="92" width="50" height="80" fill="url(#zfStripe)" stroke="#F5C518" stroke-width="4"/>
+            <defs>
+              <pattern id="zfStripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="6" height="12" fill="#000"/>
+                <rect x="6" width="6" height="12" fill="#F5C518"/>
+              </pattern>
+            </defs>
+            <line x1="350" y1="196" x2="400" y2="196" stroke="#F5C518" stroke-width="4"/>
+            <text x="278" y="196" fill="#F5C518" font-family="JetBrains Mono" font-size="17" font-weight="700"></text>
+            <text x="414" y="199" fill="#F5C518" font-family="JetBrains Mono" font-size="18" font-weight="700">← TRÙNG MẶT: 0.5 STUD</text>
+
+            <!-- Bottom: Fixed state -->
+            <rect x="16" y="242" width="828" height="196" fill="#101417" stroke="#24B85A" stroke-width="3"/>
+            <text x="40" y="280" fill="#24B85A" font-family="JetBrains Mono" font-size="22" font-weight="700">SAU KHI SỬA — CẮT NGẮN ĐÚNG 0.5 STUD, KHỚP PHẲNG</text>
+
+            <rect x="80" y="322" width="320" height="72" fill="#2864B4" stroke="#fff" stroke-width="3"/>
+            <text x="165" y="366" fill="#fff" font-family="JetBrains Mono" font-size="20" font-weight="700">PHÒNG TRƯỚC</text>
+
+            <rect x="400" y="322" width="370" height="72" fill="#1F8A4C" stroke="#fff" stroke-width="3"/>
+            <text x="495" y="366" fill="#fff" font-family="JetBrains Mono" font-size="20" font-weight="700">PHÒNG CẦU THANG</text>
+
+            <line x1="400" y1="306" x2="400" y2="412" stroke="#24B85A" stroke-width="5" stroke-dasharray="8 6"/>
+            <text x="430" y="422" text-anchor="middle" fill="#24B85A" font-family="JetBrains Mono" font-size="17" font-weight="700">MÉP NỐI SẠCH · ĐÃ KIỂM LẠI 250/250 PHÒNG</text>
+          </svg>
+
+          <div class="lesson-box">
+            <strong>BÀI HỌC RÚT RA: THU NHỎ BÀI TOÁN</strong>
+            <p>Chỉ cần <strong>2 căn phòng</strong> và <strong>1 thay đổi nhỏ</strong> để chứng minh nguyên nhân gốc — điều mà chạy kiểm tra hàng trăm phòng chưa bao giờ giải thích được.</p>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>09–10 · KHÓ KHĂN VÀ BÀI HỌC</div>
+          <div>09<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Trong quá trình học Roblox Studio, khi chạy qua cửa dẫn đến cầu thang, đôi lúc trên tường xuất hiện những vệt tối. Nhìn bằng mắt, nhóm tưởng hệ thống sinh phòng đặt hai phòng đè lên nhau.</p>
+          <p>Nhóm kiểm tra hàng trăm phòng mà không tìm ra va chạm. Sau đó, nhóm tách riêng hai phòng bị lỗi và chỉnh từng phần ở mép cửa. Hóa ra đầu tường phòng cầu thang thừa ra đúng nửa stud, khiến hai bề mặt trùng nhau (z-fighting).</p>
+          <p>Cắt ngắn thì vệt biến mất, kéo dài lại lỗi xuất hiện đúng chỗ cũ. Sau khi sửa, nhóm kiểm tra lại một lượt 250 phòng. Bài học: luôn thu nhỏ bài toán để kiểm chứng.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 10 — LIGHTING, SIGNAGE & CLOSING (EXIT Green Poster!)
+           ================================================================= -->
+      <section class="slide slide--green grid-bg-dark s10" data-title="Làm sao để người chơi muốn thử lại?" data-time="8:55–9:45" data-cue="Trở lại sân ga Bến Thành. Kết bằng câu mời 'Chơi lại đi, lần này nhớ mua thêm 20 giây nhé!'">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">09</span>
+            <span>BÀI HỌC THIẾT KẾ #2 &amp; KẾT LUẬN</span>
+          </div>
+          <div class="pill">FIN · CẢM ƠN THẦY CÔ &amp; CÁC BẠN</div>
+        </div>
+
+        <h1 class="h display reveal">LÀM SAO ĐỂ<br/>NGƯỜI CHƠI MUỐN<br/>THỬ LẠI?</h1>
+
+        <div class="sign-pills reveal d1">
+          <span class="s-pill hide">HIDE</span>
+          <span class="s-pill wait">WAIT</span>
+          <span class="s-pill go">GO</span>
+        </div>
+
+        <div class="closing-copy body reveal d2">
+          <p>Game đủ đáng sợ nhưng người chơi vẫn phải <strong>hiểu vì sao mình thua</strong>. Tối quá sẽ bỏ qua cầu dao; tín hiệu ngắn quá sẽ chưa kịp phản xạ.</p>
+          <p>Vì vậy nhóm dùng <strong>đèn đỏ → xanh</strong> khi gạt cầu dao, chữ ngắn ngay trên tường và âm thanh dẫn đường — ánh sáng &amp; âm thanh chính là cách dạy người chơi.</p>
+        </div>
+
+        <div class="quote-box reveal d3">
+          <p>“CHƠI LẠI ĐI, LẦN NÀY NHỚ MUA THÊM HAI MƯƠI GIÂY NHÉ!”</p>
+          <div class="thanks">▸ CẢM ƠN THẦY CÔ VÀ CÁC BẠN ĐÃ LẮNG NGHE · MỜI XEM PHỤ LỤC KỸ THUẬT &amp; Q&amp;A Ở SLIDE 11–12</div>
+        </div>
+
+        <div class="return-photo shot-frame reveal d1">
+          <span class="shot-tag">BEN THANH STATION · RETURN</span>
+          <img src="assets/benthanh_platform.jpg" alt="Sân ga Bến Thành với đoàn tàu bên cửa kính" />
+          <div class="shot-caption">BenThanhStation · Trở lại sân ga quen thuộc — lần này cả đội về đích</div>
+        </div>
+
+        <div class="mini-crouch shot-frame reveal d2">
+          <span class="shot-tag">SIGNAGE</span>
+          <img src="assets/crouch_room.jpg" alt="Biển CROUCH vàng nổi bật trong phòng tối" />
+          <div class="shot-caption">CrouchRoom · Tín hiệu rõ ngay trong lúc chạy</div>
+        </div>
+
+        <div class="stamp reveal d3" aria-hidden="true">
+          <div class="inner">
+            <div class="big">CHƠI<br/>LẠI ĐI!</div>
+            <div class="lbl">+20 GIÂY · 10/10</div>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>09–10 · KHÓ KHĂN VÀ BÀI HỌC</div>
+          <div>10<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Khó khăn thứ hai là làm sao để game đủ đáng sợ mà người chơi vẫn hiểu vì sao mình thua. Nếu hành lang quá tối, người chơi có thể bỏ qua cầu dao ngay trước mặt. Nếu tín hiệu quá ngắn, họ chưa kịp hiểu chuyện gì thì đã bị bắt.</p>
+          <p>Vì vậy nhóm dùng đèn đỏ chuyển xanh khi gạt cầu dao và những chữ ngắn như HIDE, WAIT, GO ngay trong lúc chạy. Ánh sáng và âm thanh cũng là cách dạy người chơi.</p>
+          <p>Điều nhóm mong nhất sau một lần lỡ tàu là nghe cả đội nói: “Chơi lại đi, lần này nhớ mua thêm hai mươi giây nhé!” Em xin cảm ơn thầy cô và các bạn đã lắng nghe.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 11 — BONUS SE370: ARCHITECTURE & LIVE POOL AUDIT (Dark)
+           ================================================================= -->
+      <section class="slide slide--dark grid-bg-dark s11" data-title="Phụ lục SE370: Kiến trúc &amp; Audit Map" data-time="SE370 · 4:55–5:50" data-cue="Dùng tình huống Lapse đuổi để tách trách nhiệm 3 module kỹ thuật.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">PHỤ LỤC A</span>
+            <span>KIẾN TRÚC KỸ THUẬT (TỪ KỊCH BẢN SE370)</span>
+          </div>
+          <div class="pill">LAPSE CHASE FLOW</div>
+        </div>
+
+        <h1 class="h display reveal">MỘT CÚ RƯỢT CỦA <span style="color:var(--hazard);">LAPSE</span> QUA 3 MODULE</h1>
+
+        <div class="arch-flow reveal d1">
+          <div class="mod-card m1">
+            <div class="m-tag">01 · SINH ĐƯỜNG CHẠY</div>
+            <h3>RoomGenerator</h3>
+            <p>Ghép phòng nối tiếp theo <code>SEGMENT_ROOMS</code>, chèn phòng công tắc (<code>SWITCH_ROOMS</code>) và phòng trốn cố định (<code>FixedVents</code>).</p>
+            <div class="test-q">? Câu hỏi test: Phòng có chỗ né hợp lệ không?</div>
+          </div>
+          <div class="mod-card m2">
+            <div class="m-tag">02 · ĐIỀU KHIỂN THỰC THỂ</div>
+            <h3>EntityManager</h3>
+            <p>Bật tiếng glitch cảnh báo, điều khiển Lapse lao <code>180 studs/s</code>, kiểm tra trượt mở nắp vent (<code>VentSlideReach=4</code>) và va chạm.</p>
+            <div class="test-q">? Câu hỏi test: Cảnh báo đến kịp để trượt không?</div>
+          </div>
+          <div class="mod-card m3">
+            <div class="m-tag">03 · ĐIỀU PHỐI LƯỢT CHƠI</div>
+            <h3>GameManager</h3>
+            <p>Quản lý tiến trình phòng, trạng thái cả đội, chuyển ga nghỉ <code>SaferoomRemake</code>, shop, vote biến thể và lưu cấp độ.</p>
+            <div class="test-q">? Câu hỏi test: Sau khi thoát có đi tiếp đúng phòng?</div>
+          </div>
+        </div>
+
+        <div class="live-audit reveal d2">
+          <div class="pool-card">
+            <h4>AUDIT LIVE RANDOM_POOL (ROBLOX STUDIO)</h4>
+            <div class="pool-stats">
+              <div class="ps-box">
+                <div class="n" style="color:var(--exit-bright);">43</div>
+                <div class="l">Phòng mẫu tồn tại</div>
+              </div>
+              <div class="ps-box">
+                <div class="n" style="color:var(--heed);">14</div>
+                <div class="l">Thiếu (bỏ qua âm thầm)</div>
+              </div>
+              <div class="ps-box">
+                <div class="n" style="color:var(--hazard);">02</div>
+                <div class="l">FixedVents (Left/Right)</div>
+              </div>
+            </div>
+            <p class="pool-note">
+              <strong>Map cố định:</strong> <code>LobbySaferoomTest</code> (live) → <code>BenThanhStation</code> → 5 tutorial (<code>Room_01</code>, <code>WallHopRoom</code>, <code>SprintRoom</code>, <code>CrouchRoom</code>, <code>SlideRoom</code>) → 7 ga <code>SaferoomRemake</code>.<br/>
+              <strong>Lưu ý:</strong> 14 tên cũ trong <code>RANDOM_POOL</code> (như <code>Escalator</code>, <code>TicketGates</code>, <code>Room_03</code>…) chưa có trong Workspace nên generator tự bỏ qua.
+            </p>
+          </div>
+          <div class="shots-pair">
+            <div class="shot-frame">
+              <span class="shot-tag">TICKETBARRIER</span>
+              <img src="assets/ticket_barrier.jpg" alt="TicketBarrier cổng soát vé đỏ trắng" />
+              <div class="shot-caption">TicketBarrier · Cổng soát vé</div>
+            </div>
+            <div class="shot-frame">
+              <span class="shot-tag">FIXEDVENTS</span>
+              <img src="assets/vent_left.jpg" alt="VentLeft chỗ nấp Lapse" />
+              <div class="shot-caption">VentLeft · Ghép khi có Lapse</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>PHỤ LỤC A · KIẾN TRÚC &amp; KIỂM TOÁN MAP LIVE</div>
+          <div>11<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Dùng ví dụ một lần bị Lapse truy đuổi để tách vai trò 3 module: <strong>RoomGenerator</strong> ghép phòng và lối trốn; <strong>EntityManager</strong> kích hoạt glitch/cảnh báo/lao 180 studs/s; <strong>GameManager</strong> quản lý tiến trình cả lượt. Khi kiểm thử có thể tách từng câu hỏi độc lập.</p>
+          <p>Kết quả đối chiếu thực tế live Studio: 43/57 phòng mẫu trong RANDOM_POOL đang tồn tại; 14 tên còn lại được bỏ qua âm thầm khi sinh map.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 12 — BONUS Q&A & FULL ENTITY MATRIX (Paper)
+           ================================================================= -->
+      <section class="slide grid-bg s12" data-title="Phụ lục Phản biện: Thực thể &amp; Q&amp;A" data-time="DỰ PHÒNG Q&amp;A" data-cue="Dùng khi thầy cô hỏi sâu về cơ chế xung đột, replayability hoặc kiểm thử trước phát hành.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">PHỤ LỤC B</span>
+            <span>MA TRẬN 6 THỰC THỂ &amp; CÂU HỎI PHẢN BIỆN</span>
+          </div>
+          <div class="pill">SE370 · BACKUP Q&amp;A</div>
+        </div>
+
+        <h1 class="h display reveal">TỔNG HỢP THỰC THỂ &amp; PHẢN BIỆN</h1>
+
+        <div class="ent-table reveal d1">
+          <div class="row head">
+            <div>Thực thể</div>
+            <div>Xuất hiện</div>
+            <div>Cơ chế / Tín hiệu</div>
+            <div>Cách sống sót</div>
+          </div>
+          <div class="row">
+            <div class="e-name" style="color:var(--ink);">Lapse</div>
+            <div class="mono">Phòng 8 · mỗi 14p</div>
+            <div>Glitch màn hình + âm thanh lỗi; lao 180 studs/s.</div>
+            <div><strong>Trượt vào hốc vent</strong> (VentLeft/Right).</div>
+          </div>
+          <div class="row">
+            <div class="e-name" style="color:var(--ink);">Crave</div>
+            <div class="mono">Sau ga 1 · 25%</div>
+            <div>Mắt trắng ngang; càng nhìn càng lao nhanh (chạm 1 = ảo giác 150s).</div>
+            <div><strong>Quay mặt đi</strong>, không giữ giữa màn hình.</div>
+          </div>
+          <div class="row">
+            <div class="e-name" style="color:var(--heed);">Heed</div>
+            <div class="mono">Sau ga 1 · 25%</div>
+            <div>Mắt đỏ; quay đi là đuổi qua cả cửa phòng (chạm 2 = chết).</div>
+            <div><strong>Tự nhìn thẳng ≥ 0,3s</strong> rồi chạy tiếp.</div>
+          </div>
+          <div class="row">
+            <div class="e-name" style="color:var(--hazard-dark);">Dozer</div>
+            <div class="mono">Chặng 2+ · 28%</div>
+            <div>Mặt vàng nhắm mắt, cảnh báo 2s → mở mắt 1s.</div>
+            <div><strong>Đứng hẳn &amp; giữ C</strong> (đang trượt = chết).</div>
+          </div>
+          <div class="row">
+            <div class="e-name" style="color:var(--ink-muted);">Corruption</div>
+            <div class="mono">Ngoài vùng an toàn</div>
+            <div>Tối dần sau 30s đứng yên → đếm ngược 5 giây.</div>
+            <div><strong>Di chuyển &gt; 3 studs</strong> trước khi về 0.</div>
+          </div>
+          <div class="row">
+            <div class="e-name" style="color:var(--rust);">TimerMonster</div>
+            <div class="mono">Chặng 2+ · hết 150s</div>
+            <div>Đèn pha trắng, còi tàu; lao xuyên tường 90 studs/s.</div>
+            <div><strong>Bước hẳn vào TrainZone</strong> (hoặc Delay Fuse).</div>
+          </div>
+        </div>
+
+        <div class="qa-grid reveal d2">
+          <div class="qa-card">
+            <p class="q">Q1. Dozer bắt đứng yên vs Corruption phạt đứng yên có mâu thuẫn?</p>
+            <p class="a">Không. Dozer chỉ yêu cầu dừng 1–2 giây theo tín hiệu; Corruption chỉ kích hoạt sau <strong>30 giây</strong> đứng yên. Hết tín hiệu Dozer là đi tiếp.</p>
+          </div>
+          <div class="qa-card">
+            <p class="q">Q2. Một người nhìn Heed hộ cả 4 người được không?</p>
+            <p class="a">Không. <strong>Mỗi người phải tự nhìn ≥ 0,3s</strong>. Đồng đội chỉ có thể báo vị trí để tránh quay lưng chạy mất.</p>
+          </div>
+          <div class="qa-card">
+            <p class="q">Q3. Vì sao người chơi quay lại khi đã thuộc cách né quái?</p>
+            <p class="a">Bố cục 43 phòng mẫu, 4/10 món shop và tổ hợp biến thể thay đổi mỗi lượt; cộng thêm mục tiêu level, phòng xa nhất và speedrun.</p>
+          </div>
+          <div class="qa-card">
+            <p class="q">Q4. Ba ca kiểm thử ưu tiên trước khi phát hành?</p>
+            <p class="a">(1) 4 người đến tàu lệch thời điểm · (2) Chạm Crave sát lúc hết ảo giác 150s · (3) Tụt FPS khi đèn + hiệu ứng + rượt đuổi xảy ra cùng lúc.</p>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>PHỤ LỤC B · MA TRẬN THỰC THỂ &amp; CÂU HỎI PHẢN BIỆN</div>
+          <div>12<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p><strong>Nếu chỉ còn 5 phút:</strong> giữ câu hỏi mở đầu, tóm tắt bối cảnh 2 câu + 7 chặng, minh họa cặp Crave–Heed và TimerMonster, 40s kiến trúc + 1 phút demo rồi kết luận.</p>
+          <p><strong>Số liệu sống:</strong> Tất cả thông số lấy trực tiếp từ <code>GameConfig</code> đang mở trong Roblox Studio (Lapse 8/14/180, Crave/Heed 150s, Dozer 28%/2s/1s, Corruption 30s/5s/3 studs, TrainTimer 150s/90 studs/s).</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 13 — BONUS C: LIVE MCP BOSS & ENTITY GALLERY
+           ================================================================= -->
+      <section class="slide slide--dark grid-bg-dark s13" data-title="Bộ sưu tập boss & quái (Live MCP)" data-time="Phụ lục C" data-cue="Chụp & giải mã trực tiếp từ ReplicatedStorage trong Roblox Studio đang mở.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">13</span>
+            <span>PHỤ LỤC C · BỘ SƯU TẬP BOSS &amp; QUÁI</span>
+          </div>
+          <div class="pill">LIVE MCP · PLACE 98762924441814</div>
+        </div>
+
+        <h1 class="h display reveal">TẠO HÌNH <span style="color:var(--hazard);">BOSS &amp; QUÁI</span> MỚI NHẤT</h1>
+        <div class="sub-note reveal d1">8 tạo hình · Studio Live</div>
+
+        <div class="boss-grid reveal d1">
+          <div class="boss-card">
+            <div class="boss-media">
+              <span class="boss-tag">3D · RS.LapseVisage</span>
+              <img class="photo" src="assets/boss_lapse_visage.jpg" alt="LapseVisage 3D mới nhất" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Lapse — Visage 3D</div>
+              <div class="bd">Mắt có gân + 6 lưỡi liềm trắng · lao 180 studs/s</div>
+            </div>
+          </div>
+
+          <div class="boss-card">
+            <div class="boss-media">
+              <span class="boss-tag">3D · RS.LapseRigidModel</span>
+              <img class="photo" src="assets/boss_lapse_rigid.jpg" alt="LapseRigidModel voxel" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Lapse — Rigid Voxel</div>
+              <div class="bd">Bản khối pixel · đồng tử cyan &amp; xúc tu tím sau</div>
+            </div>
+          </div>
+
+          <div class="boss-card white">
+            <div class="boss-media">
+              <span class="boss-tag" style="color:#E6ECF5;border-color:#E6ECF5;">EyeImages · 320×164</span>
+              <img class="pixel" src="assets/boss_crave_eye.png" alt="Crave mắt trắng nằm ngang" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Crave (Mắt trắng)</div>
+              <div class="bd">Nằm ngang · quay mặt đi, giữ giữa là lao nhanh</div>
+            </div>
+          </div>
+
+          <div class="boss-card red">
+            <div class="boss-media">
+              <span class="boss-tag" style="color:#FF6060;border-color:#FF6060;">EyeImages · 164×320</span>
+              <img class="pixel" src="assets/boss_heed_eye.png" alt="Heed mắt đỏ dựng đứng" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Heed (Mắt đỏ)</div>
+              <div class="bd">Dựng đứng · tự nhìn thẳng ≥ 0,3s để vượt qua</div>
+            </div>
+          </div>
+
+          <div class="boss-card gold">
+            <div class="boss-media dozer-trio">
+              <span class="boss-tag">DozerImages · F1–F3</span>
+              <img src="assets/boss_dozer_sleep.png" alt="Dozer F1 ngủ" />
+              <img src="assets/boss_dozer.png" alt="Dozer F2 mở mắt" />
+              <img src="assets/boss_dozer_grin.png" alt="Dozer F3 cười lớn" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Dozer (3/6 khung)</div>
+              <div class="bd">F1 ngủ 2s → F2 mở mắt 1s → F3 cười khi bắt</div>
+            </div>
+          </div>
+
+          <div class="boss-card rust">
+            <div class="boss-media">
+              <span class="boss-tag" style="color:#FF8C52;border-color:#FF8C52;">3D · RS.TimerMonster</span>
+              <img class="photo" src="assets/boss_timer_monster.jpg" alt="TimerMonster 3D đầu tàu hỏa" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">TimerMonster</div>
+              <div class="bd">Đầu tàu metro · đuổi xuyên tường khi hết 150s</div>
+            </div>
+          </div>
+
+          <div class="boss-card white">
+            <div class="boss-media">
+              <span class="boss-tag" style="color:#E6ECF5;border-color:#E6ECF5;">3D · PlatformEcho</span>
+              <img class="photo" src="assets/boss_platform_echo.jpg" alt="Bóng sân ga PlatformEcho" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Bóng sân ga (Echo)</div>
+              <div class="bd">Mặt nạ trắng · tay 5 móng bò sát sàn ga</div>
+            </div>
+          </div>
+
+          <div class="boss-card teal">
+            <div class="boss-media">
+              <span class="boss-tag" style="color:#5EEAD4;border-color:#5EEAD4;">3D · RailEyeModels.Rush</span>
+              <img class="photo" src="assets/boss_rail_eye_rush.jpg" alt="RailEyeModels Rush" />
+            </div>
+            <div class="boss-meta">
+              <div class="bn">Rail Eye — Rush</div>
+              <div class="bd">Quả cầu sắt hàm răng trắng ở intro tuyến ray</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-meta">
+          <div>PHỤ LỤC C · ẢNH BOSS TỪ STUDIO LIVE</div>
+          <div>13<span class="dot"></span>13</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Slide này gom đủ tạo hình boss/quái mới nhất trích trực tiếp từ Roblox Studio MCP đang mở (place <code>98762924441814</code>).</p>
+          <p>Crave, Heed và Dozer được giải mã trực tiếp từ <code>EyeImages</code> và <code>DozerImages</code> (dữ liệu RLE/zstd nội bộ, không qua upload ngoài). 5 model 3D còn lại (<code>LapseVisage</code>, <code>LapseRigidModel</code>, <code>TimerMonster</code>, <code>PlatformEcho</code>, <code>RailEyeModels.Rush</code>) được chụp trực tiếp trên phông tối Studio rồi dọn sạch clone tạm.</p>
+          <p>Lưu ý đồng bộ game: trong live <code>EyeClient</code>, Crave thực tế là mắt <strong>trắng nằm ngang</strong> (không phải xanh như kịch bản cũ); Slide 03, 06, 12 đã được cập nhật cho khớp.</p>
+        </template>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Floating Controls (Outside slide stage) -->
+  <nav class="deck-controls" aria-label="Điều khiển slide">
+    <button type="button" id="ctrl-prev" title="Slide trước (←)">◀</button>
+    <span class="ctrl-count" id="ctrl-count">01 / 13</span>
+    <button type="button" id="ctrl-next" title="Slide sau (→)">▶</button>
+    <button type="button" id="ctrl-notes" title="Ghi chú thuyết trình (N)">Notes [N]</button>
+    <button type="button" id="ctrl-grid" title="Danh sách slide (G)">Grid [G]</button>
+    <button type="button" id="ctrl-full" title="Toàn màn hình (F)">Full [F]</button>
+  </nav>
+
+  <!-- Presenter Speaker Notes Drawer -->
+  <aside class="notes-drawer" id="notes-drawer" aria-label="Ghi chú người nói">
+    <div class="nd-head">
+      <span id="notes-title">01/13</span>
+      <button type="button" id="notes-close">Đóng [Esc]</button>
+    </div>
+    <div id="notes-body"></div>
+  </aside>
+
+  <!-- Slide Overview Grid -->
+  <div class="overview-modal" id="overview-modal" aria-label="Tổng quan slide">
+    <div class="overview-head">
+      <span style="font-size:20px;font-weight:700;">NIGHTMATRO · TỔNG QUAN 13 SLIDE</span>
+      <button type="button" id="ov-close" style="background:var(--hazard);color:var(--ink);border:0;padding:8px 16px;font-family:var(--font-mono);font-weight:700;cursor:pointer;">ĐÓNG [Esc]</button>
+    </div>
+    <div class="overview-grid" id="overview-grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
