@@ -2114,6 +2114,262 @@ img, video, canvas, svg {
   margin-top: 3px;
 }
 
+/* === SLIDE 14: CONCRETE LESSONS LEARNED (Editorial Paper Grid) === */
+.s14 .h {
+  position: absolute;
+  left: 72px;
+  top: 90px;
+  font-size: 52px;
+  line-height: 1.24;
+  color: var(--ink);
+}
+.s14 .sub-tag {
+  position: absolute;
+  right: 72px;
+  top: 100px;
+  background: var(--ink);
+  color: var(--hazard);
+  border: 3px solid var(--ink);
+  padding: 8px 16px;
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  box-shadow: 5px 5px 0 var(--rust);
+}
+.s14 .lessons-grid {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 192px;
+  height: 756px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 24px;
+}
+.s14 .lesson-card {
+  border: 4px solid var(--ink);
+  background: #fff;
+  box-shadow: 10px 10px 0 var(--ink);
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.s14 .lesson-card.accent-y { background: #FFF8D9; box-shadow: 10px 10px 0 var(--hazard), 10px 10px 0 4px var(--ink); }
+.s14 .lesson-card.accent-b { background: #EEF4FC; box-shadow: 10px 10px 0 var(--metro-blue), 10px 10px 0 4px var(--ink); }
+.s14 .lesson-card.accent-r { background: #FDF0EE; box-shadow: 10px 10px 0 var(--heed), 10px 10px 0 4px var(--ink); }
+.s14 .lesson-card.accent-g { background: #ECF9F1; box-shadow: 10px 10px 0 var(--exit), 10px 10px 0 4px var(--ink); }
+.s14 .lesson-card.accent-o { background: #FDF3EC; box-shadow: 10px 10px 0 var(--rust), 10px 10px 0 4px var(--ink); }
+.s14 .lesson-card.accent-d { background: var(--paper-2); box-shadow: 10px 10px 0 var(--ink); }
+.s14 .lc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.s14 .lc-num {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--metro-blue);
+}
+.s14 .lesson-card.accent-r .lc-num { color: var(--heed); }
+.s14 .lesson-card.accent-o .lc-num { color: var(--rust); }
+.s14 .lesson-card.accent-g .lc-num { color: var(--exit); }
+.s14 .lesson-card.accent-d .lc-num { color: var(--ink); }
+.s14 .lc-chip {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 2px solid var(--ink);
+  background: var(--ink);
+  color: var(--hazard);
+}
+.s14 .lesson-card h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.26;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 10px 0;
+}
+.s14 .lc-case {
+  font-size: 17px;
+  line-height: 1.42;
+  color: var(--ink-muted);
+  margin: 0 0 14px 0;
+  border-left: 4px solid var(--ink);
+  padding-left: 12px;
+}
+.s14 .lc-takeaway {
+  margin-top: auto;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 12px 14px;
+  font-size: 17px;
+  line-height: 1.38;
+}
+.s14 .lc-takeaway strong {
+  color: var(--hazard);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 4px;
+}
+
+/* === SLIDE 15: THANK YOU — VNG, MENTOR DatNP, UIT & AUDIENCE (Metro Blue Poster) === */
+.s15 .h {
+  position: absolute;
+  left: 72px;
+  top: 94px;
+  width: 980px;
+  font-size: 62px;
+  line-height: 1.26;
+  color: var(--paper);
+}
+.s15 .h .hl { color: var(--hazard); }
+.s15 .lead {
+  position: absolute;
+  left: 72px;
+  top: 204px;
+  width: 960px;
+  font-size: 24px;
+  line-height: 1.46;
+  color: #E3ECF8;
+}
+.s15 .thanks-grid {
+  position: absolute;
+  left: 72px;
+  top: 296px;
+  width: 1020px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 24px;
+  height: 468px;
+}
+.s15 .ty-card {
+  border: 4px solid var(--paper);
+  background: var(--panel);
+  color: var(--paper);
+  padding: 24px 26px;
+  box-shadow: 10px 10px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.s15 .ty-card.vng {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 10px 10px 0 var(--hazard);
+}
+.s15 .ty-card.mentor {
+  background: var(--hazard);
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 10px 10px 0 var(--ink);
+}
+.s15 .ty-card .ty-k {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--hazard);
+  margin-bottom: 6px;
+}
+.s15 .ty-card.vng .ty-k { color: var(--rust); }
+.s15 .ty-card.mentor .ty-k { color: var(--metro-blue-dark); }
+.s15 .ty-card h3 {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.24;
+  text-transform: uppercase;
+  margin: 0 0 10px 0;
+}
+.s15 .ty-card p {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.44;
+  color: #DDD7C9;
+}
+.s15 .ty-card.vng p,
+.s15 .ty-card.mentor p { color: #1E2428; }
+
+.s15 .hero-side {
+  position: absolute;
+  right: 72px;
+  top: 112px;
+  width: 686px;
+  height: 652px;
+  box-shadow: 14px 14px 0 var(--ink);
+}
+.s15 .hero-side .end-badge {
+  position: absolute;
+  right: 22px;
+  bottom: 64px;
+  z-index: 4;
+  background: var(--exit);
+  color: #fff;
+  border: 4px solid var(--ink);
+  box-shadow: 7px 7px 0 var(--ink);
+  padding: 10px 20px;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.s15 .closing-banner {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  top: 804px;
+  height: 126px;
+  border: 4px solid var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 10px 10px 0 var(--hazard);
+  padding: 0 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+}
+.s15 .closing-banner .cb-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.26;
+  color: var(--hazard);
+  text-transform: uppercase;
+}
+.s15 .closing-banner .cb-meta {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--paper);
+  text-align: right;
+  line-height: 1.48;
+  white-space: nowrap;
+}
+.s15 .bottom-stripe {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 78px;
+}
+
 /* ---------- 4. FLOATING DECK CONTROLS (Outside Slide Design System) ---------- */
 .deck-controls {
   position: fixed;

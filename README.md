@@ -1,6 +1,6 @@
 # Nightmatro — Slide Thuyết Trình
 
-Bộ **13 slide HTML** (khung cố định 16:9 `1920×1080`) giới thiệu game kinh dị co-op **Nightmatro** (Roblox), sử dụng ảnh map & tạo hình boss/quái trích trực tiếp từ Roblox Studio live.
+Bộ **15 slide HTML** (khung cố định 16:9 `1920×1080`) giới thiệu game kinh dị co-op **Nightmatro** (Roblox), sử dụng ảnh map & tạo hình boss/quái trích trực tiếp từ Roblox Studio live.
 
 ## Xem trực tuyến
 - GitHub Pages: https://huyhoang171106.github.io/nightmatro-slides/
@@ -9,7 +9,7 @@ Bộ **13 slide HTML** (khung cố định 16:9 `1920×1080`) giới thiệu gam
 ## Phím tắt & demo tương tác
 - `←` / `→`, `Space`, `PgUp` / `PgDn`, `Home` / `End`: chuyển slide
 - `N`: mở/đóng ghi chú người nói (speaker notes tiếng Việt)
-- `G`: lưới tổng quan 13 slide
+- `G`: lưới tổng quan 15 slide
 - `F`: toàn màn hình | `Esc`: đóng overlay
 - `A` (Slide 03): hiện/ẩn đáp án quiz **Crave vs Heed**
 - `D` (Slide 04): kích hoạt **Delay Fuse (+20s)** (`00:10 → 00:30`)
@@ -20,3 +20,5 @@ Bộ **13 slide HTML** (khung cố định 16:9 `1920×1080`) giới thiệu gam
 - **11**: Kiến trúc `RoomGenerator` / `EntityManager` / `GameManager` & kiểm kê `RANDOM_POOL` (`43/57` phòng hoạt động).
 - **12**: Ma trận đầy đủ 6 thực thể & Q&A phản biện.
 - **13**: Bộ sưu tập 8 tạo hình boss/quái mới nhất từ Roblox Studio MCP (`LapseVisage`, `LapseRigidModel`, `Crave`, `Heed`, `Dozer F1–F3`, `TimerMonster`, `PlatformEcho`, `RailEye Rush`).
+- **14**: 6 bài học thực chiến rút từ lỗi, lệch config và thiết kế co-op thật của Nightmatro.
+- **15**: Lời cảm ơn VNG, anh mentor DatNP, UIT và tất cả mọi người đã lắng nghe.

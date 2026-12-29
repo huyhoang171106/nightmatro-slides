@@ -70,7 +70,7 @@
 
         <div class="slide-meta">
           <div>01–02 · GIỚI THIỆU VÀ VÒNG CHƠI</div>
-          <div>01<span class="dot"></span>13</div>
+          <div>01<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -184,7 +184,7 @@
 
         <div class="slide-meta">
           <div>01–02 · GIỚI THIỆU VÀ VÒNG CHƠI</div>
-          <div>02<span class="dot"></span>13</div>
+          <div>02<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -284,7 +284,7 @@
 
         <div class="slide-meta">
           <div>03–04 · SINH TỒN VÀ PHỐI HỢP</div>
-          <div>03<span class="dot"></span>13</div>
+          <div>03<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -351,7 +351,7 @@
 
         <div class="slide-meta">
           <div>03–04 · SINH TỒN VÀ PHỐI HỢP</div>
-          <div>04<span class="dot"></span>13</div>
+          <div>04<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -457,7 +457,7 @@
 
         <div class="slide-meta">
           <div>05–06 · TIẾN TRÌNH VÀ QUẢNG BÁ</div>
-          <div>05<span class="dot"></span>13</div>
+          <div>05<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -558,7 +558,7 @@
 
         <div class="slide-meta">
           <div>05–06 · TIẾN TRÌNH VÀ QUẢNG BÁ</div>
-          <div>06<span class="dot"></span>13</div>
+          <div>06<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -646,7 +646,7 @@
 
         <div class="slide-meta">
           <div>07–08 · DOANH THU VÀ PHÁT HÀNH</div>
-          <div>07<span class="dot"></span>13</div>
+          <div>07<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -723,7 +723,7 @@
 
         <div class="slide-meta">
           <div>07–08 · DOANH THU VÀ PHÁT HÀNH</div>
-          <div>08<span class="dot"></span>13</div>
+          <div>08<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -821,7 +821,7 @@
 
         <div class="slide-meta">
           <div>09–10 · KHÓ KHĂN VÀ BÀI HỌC</div>
-          <div>09<span class="dot"></span>13</div>
+          <div>09<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -882,7 +882,7 @@
 
         <div class="slide-meta">
           <div>09–10 · KHÓ KHĂN VÀ BÀI HỌC</div>
-          <div>10<span class="dot"></span>13</div>
+          <div>10<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -965,7 +965,7 @@
 
         <div class="slide-meta">
           <div>PHỤ LỤC A · KIẾN TRÚC &amp; KIỂM TOÁN MAP LIVE</div>
-          <div>11<span class="dot"></span>13</div>
+          <div>11<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -1054,7 +1054,7 @@
 
         <div class="slide-meta">
           <div>PHỤ LỤC B · MA TRẬN THỰC THỂ &amp; CÂU HỎI PHẢN BIỆN</div>
-          <div>12<span class="dot"></span>13</div>
+          <div>12<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -1172,7 +1172,7 @@
 
         <div class="slide-meta">
           <div>PHỤ LỤC C · ẢNH BOSS TỪ STUDIO LIVE</div>
-          <div>13<span class="dot"></span>13</div>
+          <div>13<span class="dot"></span>15</div>
         </div>
 
         <template class="speaker-notes">
@@ -1182,13 +1182,208 @@
         </template>
       </section>
 
+      <!-- =================================================================
+           SLIDE 14 — LESSONS LEARNED (SPECIFIC TO NIGHTMATRO)
+           ================================================================= -->
+      <section class="slide grid-bg s14" data-title="Bài học thực chiến từ Nightmatro" data-time="Tổng kết" data-cue="6 bài học rút trực tiếp từ lỗi, lệch config và playtest thật của dự án.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">14</span>
+            <span>TỔNG KẾT · BÀI HỌC THỰC CHIẾN</span>
+          </div>
+          <div class="pill">RÚT TỪ DỰ ÁN NIGHTMATRO</div>
+        </div>
+
+        <h1 class="h display reveal">6 BÀI HỌC <span style="color:var(--metro-blue);">XƯƠNG MÁU</span> TỪ DỰ ÁN</h1>
+        <div class="sub-tag reveal d1">Không lý thuyết suông</div>
+
+        <div class="lessons-grid reveal d1">
+          <article class="lesson-card accent-r">
+            <div>
+              <div class="lc-top">
+                <span class="lc-num">01</span>
+                <span class="lc-chip">Data vs Scene</span>
+              </div>
+              <h3>Đừng tin mảng cấu hình phòng</h3>
+              <p class="lc-case"><code>RANDOM_POOL</code> khai 57 phòng, nhưng Studio live chỉ có 43 — 14 phòng bị bỏ qua âm thầm, game vẫn chạy nên tưởng đủ.</p>
+            </div>
+            <div class="lc-takeaway">
+              <strong>Bài học</strong>
+              Luôn kiểm kê asset lúc boot bằng <code>warn/assert</code>, liệt kê đúng tên phòng thiếu thay vì đếm tay trên config.
+            </div>
+          </article>
+
+          <article class="lesson-card accent-y">
+            <div>
+              <div class="lc-top">
+                <span class="lc-num">02</span>
+                <span class="lc-chip">Level Art</span>
+              </div>
+              <h3>Đo mép nối bằng số, đừng ước mắt</h3>
+              <p class="lc-case">Vệt đen z-fighting ở <code>LStairRoom</code> lộ ra từ đúng <strong>0,5 stud</strong> đầu tường thừa chồng mặt hai phòng kế nhau.</p>
+            </div>
+            <div class="lc-takeaway">
+              <strong>Bài học</strong>
+              Chốt lưới snap chẵn và điểm gắn chuẩn (<code>Pivot/Socket</code>); sửa 1 mẫu phòng xong phải rà lại toàn tuyến 250/250 phòng.
+            </div>
+          </article>
+
+          <article class="lesson-card accent-b">
+            <div>
+              <div class="lc-top">
+                <span class="lc-num">03</span>
+                <span class="lc-chip">Release Ops</span>
+              </div>
+              <h3>Lệch Studio live và Git là bom nổ chậm</h3>
+              <p class="lc-case">Live chạy <code>LobbySaferoomTest</code> &amp; <code>SHOP_ENABLED=true</code>, còn repo local giữ <code>BenThanhReplica</code> &amp; <code>false</code>; cờ dev vẫn bật <code>true</code>.</p>
+            </div>
+            <div class="lc-takeaway">
+              <strong>Bài học</strong>
+              Giữ 1 nguồn sự thật (Rojo/commit trước playtest) và khóa checklist tắt cờ debug trước mỗi lần publish công khai.
+            </div>
+          </article>
+
+          <article class="lesson-card accent-d">
+            <div>
+              <div class="lc-top">
+                <span class="lc-num">04</span>
+                <span class="lc-chip">Signage / UX</span>
+              </div>
+              <h3>Tín hiệu rõ giá trị hơn quái phức tạp</h3>
+              <p class="lc-case"><code>Crave</code> và <code>Heed</code> phản ứng ngược nhau; ngay cả kịch bản cũ từng ghi nhầm Crave màu xanh trong khi live vẽ trắng nằm ngang.</p>
+            </div>
+            <div class="lc-takeaway">
+              <strong>Bài học</strong>
+              Hai cơ chế chết người phải khác nhau ở cả <strong>hình dáng + hướng + màu + âm thanh</strong> để người chơi đọc được trong 0,5 giây.
+            </div>
+          </article>
+
+          <article class="lesson-card accent-o">
+            <div>
+              <div class="lc-top">
+                <span class="lc-num">05</span>
+                <span class="lc-chip">QA / Test</span>
+              </div>
+              <h3>Test biên &amp; lệch nhịp, không chỉ solo đẹp</h3>
+              <p class="lc-case">Đi 1 mình qua <code>TrainZone</code> lúc nào cũng mượt; lỗi khó nằm ở 4 người tới tàu lệch giờ, <code>Dozer</code> gặp <code>Corruption</code>, hay chạm <code>Crave</code> sát 150s.</p>
+            </div>
+            <div class="lc-takeaway">
+              <strong>Bài học</strong>
+              Lập danh sách test ca biên đa người (bất đồng bộ, hết giờ, tụt FPS khi đèn + hiệu ứng nổ cùng lúc) trước khi chốt demo.
+            </div>
+          </article>
+
+          <article class="lesson-card accent-g">
+            <div>
+              <div class="lc-top">
+                <span class="lc-num">06</span>
+                <span class="lc-chip">Game Design</span>
+              </div>
+              <h3>Một món đồ gánh cả chất co-op</h3>
+              <p class="lc-case"><code>Delay Fuse</code> (8 vé, +20s) rẻ ngang giày chạy cá nhân nhưng tạo khoảnh khắc đáng nhớ nhất: hy sinh tốc độ riêng để cứu bạn giây 00:10.</p>
+            </div>
+            <div class="lc-takeaway">
+              <strong>Bài học</strong>
+              Ưu tiên thiết kế công cụ tạo <strong>đánh đổi giữa cá nhân và cả đội</strong> hơn là chỉ cộng thêm chỉ số hay thêm quái mới.
+            </div>
+          </article>
+        </div>
+
+        <div class="slide-meta">
+          <div>14 · BÀI HỌC THỰC CHIẾN TỪ NIGHTMATRO</div>
+          <div>14<span class="dot"></span>15</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Nhìn lại quá trình làm Nightmatro, có 6 bài học kỹ thuật và thiết kế rất cụ thể tụi mình gặp trực tiếp:</p>
+          <p>Một là kiểm kê asset tự động vì 14/57 phòng trong RANDOM_POOL bị bỏ qua âm thầm. Hai là chuẩn hóa mép nối bằng số sau vụ 0,5 stud ở LStairRoom. Ba là đồng bộ live Studio với repo Git và nhớ tắt DEV_TOOLS_PUBLISHED.</p>
+          <p>Bốn là tín hiệu thị giác phải tách bạch (Crave trắng ngang vs Heed đỏ dọc). Năm là test biên lệch nhịp 4 người thay vì chỉ chạy solo. Và sáu là một vật phẩm như Delay Fuse đủ tạo câu chuyện co-op mạnh hơn nhiều hiệu ứng phụ.</p>
+        </template>
+      </section>
+
+      <!-- =================================================================
+           SLIDE 15 — THANK YOU (VNG, Mentor DatNP, UIT & Audience)
+           ================================================================= -->
+      <section class="slide slide--blue grid-bg-dark s15" data-title="Lời cảm ơn" data-time="Kết thúc" data-cue="Cảm ơn VNG, anh mentor DatNP, UIT và tất cả mọi người đã lắng nghe.">
+        <div class="topbar">
+          <div class="left-group">
+            <span class="line-badge">15</span>
+            <span>KẾT THÚC · LỜI CẢM ƠN</span>
+          </div>
+          <div class="pill">NIGHTMATRO · UIT × VNG</div>
+        </div>
+
+        <h1 class="h display reveal">XIN CHÂN THÀNH <span class="hl">CẢM ƠN</span></h1>
+        <p class="lead reveal d1">
+          Một chặng đường đáng nhớ để lần đầu tự tay đưa ý tưởng thành sản phẩm game kinh dị co-op chạy thực trên <strong>Roblox</strong>.
+        </p>
+
+        <div class="thanks-grid reveal d1">
+          <article class="ty-card vng">
+            <div>
+              <div class="ty-k">▸ Môi trường thực tế</div>
+              <h3>VNG</h3>
+              <p>Cảm ơn <strong>VNG</strong> đã tạo điều kiện và môi trường học tập, cọ xát chuyên nghiệp giúp sinh viên tiếp cận quy trình phát triển game thực thụ.</p>
+            </div>
+          </article>
+
+          <article class="ty-card mentor">
+            <div>
+              <div class="ty-k">▸ Hướng dẫn &amp; đồng hành</div>
+              <h3>Anh mentor DatNP</h3>
+              <p>Cảm ơn anh <strong>DatNP</strong> đã hỗ trợ, góp ý và đồng hành tận tình suốt quá trình — từ gỡ lỗi map, cân chỉnh gameplay đến hoàn thiện buổi trình bày.</p>
+            </div>
+          </article>
+
+          <article class="ty-card">
+            <div>
+              <div class="ty-k">▸ Nền tảng môn học</div>
+              <h3>Trường ĐH CNTT — UIT</h3>
+              <p>Cảm ơn <strong>UIT</strong> đã xây dựng môn học bổ ích, mang lại cơ hội quý giá để tụi mình trực tiếp tiếp xúc và thực hành làm game trên nền tảng Roblox.</p>
+            </div>
+          </article>
+
+          <article class="ty-card">
+            <div>
+              <div class="ty-k">▸ Người nghe &amp; đồng đội</div>
+              <h3>Tất cả mọi người</h3>
+              <p>Cảm ơn quý thầy cô, các bạn và mọi người đã dành thời gian lắng nghe, đặt câu hỏi và góp ý cho dự án <strong>Nightmatro</strong> hôm nay.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="hero-side shot-frame reveal d2">
+          <span class="shot-tag">● BẾN THÀNH · CHUYẾN CUỐI</span>
+          <img src="assets/benthanh_platform.jpg" alt="Sân ga Bến Thành Nightmatro" />
+          <div class="end-badge">HẸN GẶP LẠI!</div>
+          <div class="shot-caption">Nightmatro · Co-op Metro Horror on Roblox</div>
+        </div>
+
+        <div class="closing-banner reveal d2">
+          <div class="cb-title">CẢM ƠN ĐÃ LẮNG NGHE · SẴN SÀNG TRAO ĐỔI &amp; NHẬN GÓP Ý!</div>
+          <div class="cb-meta">UIT × VNG<br/>MENTOR: DatNP · NIGHTMATRO</div>
+        </div>
+
+        <div class="hazard-stripe bottom-stripe"></div>
+
+        <div class="slide-meta">
+          <div>15 · LỜI CẢM ƠN · NIGHTMATRO</div>
+          <div>15<span class="dot"></span>15</div>
+        </div>
+
+        <template class="speaker-notes">
+          <p>Trước khi kết thúc, em xin gửi lời cảm ơn chân thành đến VNG đã tạo điều kiện và môi trường học tập rất tốt; cảm ơn anh mentor DatNP đã luôn nhiệt tình hỗ trợ, góp ý cho tụi em từng bước trong quá trình làm game.</p>
+          <p>Em cũng cảm ơn trường Đại học Công nghệ Thông tin (UIT) đã tạo ra môn học bổ ích để tụi em có cơ hội được tiếp xúc thực tế với việc làm game Roblox, và cảm ơn tất cả mọi người đã dành thời gian lắng nghe phần trình bày Nightmatro hôm nay. Rất mong nhận được góp ý từ thầy cô, anh mentor và các bạn!</p>
+        </template>
+      </section>
+
     </main>
   </div>
 
   <!-- Floating Controls (Outside slide stage) -->
   <nav class="deck-controls" aria-label="Điều khiển slide">
     <button type="button" id="ctrl-prev" title="Slide trước (←)">◀</button>
-    <span class="ctrl-count" id="ctrl-count">01 / 13</span>
+    <span class="ctrl-count" id="ctrl-count">01 / 15</span>
     <button type="button" id="ctrl-next" title="Slide sau (→)">▶</button>
     <button type="button" id="ctrl-notes" title="Ghi chú thuyết trình (N)">Notes [N]</button>
     <button type="button" id="ctrl-grid" title="Danh sách slide (G)">Grid [G]</button>
@@ -1198,7 +1393,7 @@
   <!-- Presenter Speaker Notes Drawer -->
   <aside class="notes-drawer" id="notes-drawer" aria-label="Ghi chú người nói">
     <div class="nd-head">
-      <span id="notes-title">01/13</span>
+      <span id="notes-title">01/15</span>
       <button type="button" id="notes-close">Đóng [Esc]</button>
     </div>
     <div id="notes-body"></div>
@@ -1207,7 +1402,7 @@
   <!-- Slide Overview Grid -->
   <div class="overview-modal" id="overview-modal" aria-label="Tổng quan slide">
     <div class="overview-head">
-      <span style="font-size:20px;font-weight:700;">NIGHTMATRO · TỔNG QUAN 13 SLIDE</span>
+      <span style="font-size:20px;font-weight:700;">NIGHTMATRO · TỔNG QUAN 15 SLIDE</span>
       <button type="button" id="ov-close" style="background:var(--hazard);color:var(--ink);border:0;padding:8px 16px;font-family:var(--font-mono);font-weight:700;cursor:pointer;">ĐÓNG [Esc]</button>
     </div>
     <div class="overview-grid" id="overview-grid"></div>
