@@ -30,7 +30,7 @@
     const cue = s.dataset.cue || "";
     const notesTpl = s.querySelector("template.speaker-notes");
     notesTitle.textContent = `${String(index + 1).padStart(2, "0")}/${String(slides.length).padStart(2, "0")} · ${title}${time ? " · " + time : ""}`;
-    notesBody.innerHTML = (cue ? `<div class="nd-cue">▸ ${cue}</div>` : "") + (notesTpl ? notesTpl.innerHTML : "<p>Không có ghi chú.</p>");
+    notesBody.innerHTML = (cue ? `<div class="nd-cue">${cue}</div>` : "") + (notesTpl ? notesTpl.innerHTML : "<p>Không có ghi chú.</p>");
   }
 
   function updateOverview() {
@@ -90,8 +90,8 @@
     timerVal.textContent = on ? "00:30" : "00:10";
     if (timerStatus) {
       timerStatus.textContent = on
-        ? "ĐÃ KÍCH HOẠT DELAY FUSE · +20 GIÂY CHO CẢ ĐỘI"
-        : "NGUY HIỂM · HẾT GIỜ LÀ QUÁI ĐUỔI XUYÊN TƯỜNG";
+        ? "Đã dùng Delay Fuse. Cộng 20 giây cho cả đội"
+        : "Hết giờ thì quái đuổi xuyên tường";
     }
     btnFuse.textContent = on ? "ĐẶT LẠI 10S [D]" : "DÙNG DELAY FUSE +20S [D]";
   }
@@ -107,8 +107,8 @@
     xpBig.textContent = on ? "105 XP" : "70 XP";
     if (xpSub) {
       xpSub.innerHTML = on
-        ? "Ga nghỉ 3 · 70 × 1.5 (trần)<br/>+35 XP · Cân nhắc đánh đổi bóng tối!"
-        : "Ga nghỉ 3 · Mức thưởng gốc<br/>(WeakLight ×1.2 + Blackout ×1.3)";
+        ? "Ga nghỉ 3 · 70 × 1.5 (mức trần)<br/>Tăng 35 XP, đổi lại phòng tối hơn."
+        : "Ga nghỉ 3 · Mức thưởng gốc<br/>WeakLight ×1.2 và Blackout ×1.3";
     }
     btnMod.textContent = on ? "TẮT BIẾN THỂ [X]" : "BẬT BIẾN THỂ [X]";
   }
@@ -161,7 +161,7 @@
     }
   });
 
-  // Initial hash support (#1 .. #12)
+  // Initial hash support (#1 .. #15)
   function fromHash() {
     const m = location.hash.match(/^#(\d+)$/);
     if (m) return parseInt(m[1], 10) - 1;
